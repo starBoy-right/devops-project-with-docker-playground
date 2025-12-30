@@ -1,0 +1,8 @@
+services:
+  landing-page:
+    image: nginx:latest
+    container_name: hijo_landing
+    ports:
+      - "80:80"
+    volumes:
+      - ./html:/usr/share/nginx/html
